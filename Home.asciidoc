@@ -1,1 +1,7 @@
-Welcome to the MN wiki!
+
+= MN (Graph)
+
+.*¿Qué es?*
+Es un programa que maneja distintos métodos numéricos, así como otras características que se irán agregando.
+
+Ve el resto del wiki para comenzar a usarlo.
